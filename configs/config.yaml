@@ -1,0 +1,38 @@
+data:
+  tickers:
+    - AAPL
+    - MSFT
+    - GOOGL
+    - AMZN
+    - JPM
+    - GS
+    - BAC
+    - V
+    - MA
+    - BRK-B
+  period: "2y"
+  interval: "1d"
+  raw_path: "data/raw/"
+  processed_path: "data/processed/"
+
+technical_indicators:
+  sma_windows: [20, 50, 200]
+  ema_windows: [12, 26]
+  rsi_period: 14
+  macd:
+    fast: 12
+    slow: 26
+    signal: 9
+  bollinger:
+    window: 20
+    num_std: 2
+
+dashboard:
+  title: "Financial Markets Analytics Dashboard"
+  theme: "plotly_white"
+  port: 8050
+  debug: false
+
+paths:
+  reports: "reports/"
+  figures: "reports/figures/"

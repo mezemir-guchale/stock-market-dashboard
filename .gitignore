@@ -1,0 +1,15 @@
+data/raw/*.csv
+data/processed/*.csv
+reports/figures/*.png
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+venv/
+.venv/
+.vscode/
+.idea/
+.ipynb_checkpoints/
+.DS_Store
